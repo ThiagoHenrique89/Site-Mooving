@@ -1,5 +1,5 @@
   <header>
-    <div class="casePage">
+    <div class="bannerCase casePage">
       <picture>
         <img src="/assets/images/cases/under-division/banner-under-division.jpg" alt="Under Division" >
       </picture>
