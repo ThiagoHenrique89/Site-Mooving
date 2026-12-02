@@ -28,6 +28,10 @@ $rotas = [
     'videos-audiovisual' => [
         'titulo' => 'Produção de Vídeos em Jundiaí | Mooving',
         'descricao' => 'Produtora de vídeos em Jundiaí para mídias sociais, vídeos comerciais e institucionais. Criamos conteúdo audiovisual que engaja e transforma sua comunicação.'
+    ],
+    'cases/under-division' => [
+        'titulo' => 'Under Division | Mooving',
+        'descricao' => 'Identidade visual para Under Division - São Paulo.'
     ]
 ];
 
@@ -47,10 +51,14 @@ if (array_key_exists($pagina, $rotas)) {
 // Inclui o cabeçalho
 include 'includes/header.php';
 
-// Inclui a página correspondente (se existir), ou exibe erro 404
+// Inclui a página correspondente, ou exibe erro 404
 $arquivo = "paginas/$pagina.php";
+$arquivoCase = "paginas/cases/$pagina.php";
+
 if (file_exists($arquivo)) {
     include $arquivo;
+} elseif (file_exists($arquivoCase)) {
+    include $arquivoCase;
 } else {
     include "paginas/404.php";
 }

@@ -551,6 +551,91 @@ footer .container p {
     top: 1vw;
 }
 
+
+/* CASE PAGE */
+.casePage {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Imagens gerais */
+.casePage img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    margin: 0;
+    padding: 0;
+}
+
+/* Imagem principal */
+.casePage__hero {
+    width: 100%;
+}
+
+/* Grades */
+.casePage__grid {
+    display: grid;
+    width: 100%;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.casePage__grid--five {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.casePage__grid--four {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.casePage__grid--three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.casePage__grid--two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+
+
+/* Banners horizontais */
+.casePage__banners {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.caseInfo {
+    padding: 100px 0px;
+}
+
+.caseInfo h1, .caseInfo p {
+
+    color: #161616;
+
+}
+.underImg{
+    position: relative;
+    top: -2px;
+}
+.categoriasCases {
+    text-transform: uppercase;
+
+}
+
+
 @keyframes deslizar {
     0% { transform: translateX(0); }
     100% { transform: translateX(-50%); }
@@ -719,5 +804,28 @@ footer .container p {
 
     .secao-intro {
         padding-top: 138px;
+    }
+    
+    .casePage__grid--three,
+    .casePage__grid--two,
+    .casePage__grid--four,
+    .casePage__grid--five {
+        grid-template-columns: 1fr;
+    }
+
+    .casePage__hero {
+        aspect-ratio: auto;
+    }
+
+    .casePage__grid img,
+    .casePage__banners img {
+        aspect-ratio: auto;
+        height: auto;
+    }
+
+    .casePage img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
     }
 }
