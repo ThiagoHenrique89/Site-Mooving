@@ -635,6 +635,10 @@ footer .container p {
 
 }
 
+.caseInfo__creditName {
+    font-weight: 300;
+
+}
 
 @keyframes deslizar {
     0% { transform: translateX(0); }

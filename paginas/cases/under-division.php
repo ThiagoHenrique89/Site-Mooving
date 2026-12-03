@@ -20,6 +20,13 @@
         <p>Cada material foi desenvolvido respeitando a identidade criada para a edição, garantindo unidade estética e uma comunicação alinhada à dimensão e à proposta da Under Division. Do conteúdo estático às produções audiovisuais, buscamos transformar a identidade visual em uma experiência de comunicação dinâmica, reconhecível e conectada ao universo da música eletrônica.</p>
 
         <p>O resultado foi uma presença digital construída de forma integrada, com diferentes formatos e linguagens trabalhando em conjunto para fortalecer a divulgação de uma edição histórica do evento.</p>
+
+        <h3>Cobertura de fotos: <span class="caseInfo__creditName">Eudig</span></h3> 
+        <div class="coluna-redes">
+        <a href="https://www.instagram.com/eudig_/" target="_blank"><img src="/assets/images/icones/instagram.webp" alt="Instagram" class="icone-rede" width="24" height="24" loading="lazy"></a>
+        <a href="https://eudig.work/" target="_blank"><img src="/assets/images/icones/site.png" alt="Web Site" class="icone-rede" width="24" height="24" loading="lazy"></a>
+      </div>
+ 
     </div>
 
     <!-- Grade com 3 colunas -->
