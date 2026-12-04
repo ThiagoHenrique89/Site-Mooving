@@ -45,6 +45,10 @@
         <img src="/assets/images/cases/voodoodoll/voodoodoll-camisetas.jpg" alt="Voodoo Doll">
         <img src="/assets/images/cases/voodoodoll/off-white-frente.jpg" alt="Voodoo Doll">
     </div>
+          <!-- Grade com 3 colunas -->
+    <div class="casePage__grid casePage__grid--one">
+        <img src="/assets/images/cases/voodoodoll/banner.jpg" alt="Voodoo Doll">
+    </div>
             <!-- Grade com 2 colunas -->
     <div class="casePage__grid casePage__grid--three">
         <img src="/assets/images/cases/voodoodoll/camiseta-oversized-off-white-knight-of-the-moonlight.jpg" alt="Voodoo Doll">
