@@ -33,6 +33,11 @@ $rotas = [
         'titulo' => 'Under Division | Mooving',
         'descricao' => 'Identidade visual para Under Division - São Paulo.'
     ]
+    ,
+    'cases/voodoodoll' => [
+        'titulo' => 'Voodoodoll Clothing | Mooving',
+        'descricao' => 'Branding e Identidade Visual para Voodoodoll Clothing'
+    ]
 ];
 
 // Captura a página solicitada (exemplo: site.com.br/servicos)

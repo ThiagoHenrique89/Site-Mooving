@@ -639,6 +639,19 @@ footer .container p {
     font-weight: 300;
 
 }
+.voodooBg{
+    background-color: #858585;
+}
+
+
+.voodooBg img{
+    max-width: 1920px ;
+    margin: 0 auto
+}
+
+.casePage__grid--one {
+    grid-template-columns: 1fr;
+}
 
 @keyframes deslizar {
     0% { transform: translateX(0); }
