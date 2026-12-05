@@ -653,6 +653,16 @@ footer .container p {
     grid-template-columns: 1fr;
 }
 
+.mobile-only {
+        display: none;
+}
+
+.desktop-only {
+        display: block;
+}
+
+
+
 @keyframes deslizar {
     0% { transform: translateX(0); }
     100% { transform: translateX(-50%); }
@@ -851,5 +861,22 @@ footer .container p {
     }
     .caseInfo {
         padding: 50px 25px
+    }
+    .desktop-only {
+    display: none !important;
+}
+
+.mobile-only {
+    display: block !important;
+
+}
+.desktop-only {
+    display: none;
+    
+}
+.etiquetas img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
     }
 }

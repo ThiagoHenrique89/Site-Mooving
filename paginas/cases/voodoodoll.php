@@ -30,8 +30,7 @@
             <!-- Grade com 2 colunas -->
     <div class="casePage__grid casePage__grid--two">
         <img src="/assets/images/cases//voodoodoll/voodoodoll-gif1.gif" alt="Voodoo Doll">
-        <img src="/assets/images/cases//voodoodoll/voodoodoll-gif2.gif" alt="Voodoo Doll">
-
+        <img class="desktop-only" src="/assets/images/cases//voodoodoll/voodoodoll-gif2.gif" alt="Voodoo Doll">
     </div>
 
 
@@ -43,9 +42,17 @@
         <img src="/assets/images/cases/voodoodoll/camiseta-voodoodoll-under-division.jpg" alt="Voodoo Doll">
     </div>
 
-    <div style="background-color: #0d0d0d !important;" class="voodooBg casePage__grid casePage__grid--one">
+    <div style="background-color: #2e2e2e !important;" class="voodooBg casePage__grid casePage__grid--one desktop-only">
         <img src="/assets/images/cases/voodoodoll/voodoodoll-mockup-celular-notebook.jpg" alt="Voodoo Doll">
     </div>
+    
+
+    <div class=" casePage__grid casePage__grid--one mobile-only">
+        <img src="/assets/images/cases/voodoodoll/voodoodoll-notebook.jpg" alt="Voodoo Doll">
+        <img src="/assets/images/cases/voodoodoll/voodoodoll-celular.jpg" alt="Voodoo Doll">
+    </div>
+    
+
         <!-- Grade com 3 colunas -->
     <div class="casePage__grid casePage__grid--three">
         <img src="/assets/images/cases/voodoodoll/camiseta-voodoodoll-drexciya-branca.jpg" alt="Voodoo Doll">
@@ -54,7 +61,7 @@
     </div>
 
              <!-- Grade com 3 colunas -->
-    <div class="casePage__grid casePage__grid--one">
+    <div class="etiquetas casePage__grid casePage__grid--one">
         <img src="/assets/images/cases/voodoodoll/banner-voodoodoll-etiquetas.jpg" alt="Voodoo Doll">
     </div>
 
