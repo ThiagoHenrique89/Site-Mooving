@@ -159,7 +159,7 @@
 		<section class="footer-cta">
 			<div class="container">
 				<div class="area-cta">
-					<h2>Vamos Criar<br> Algo Incrível</h2>
+					<h2>vamos criar<br> algo incrível</h2>
 				</div>
 			</div>
 		</section>
