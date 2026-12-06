@@ -158,55 +158,7 @@
 		</section>
   		
 		
-		<section class="projetos">
 
-  			<div class="container">
-			<div class="projetos__intro">
-				<h2>
-					<span class="fundoVerde">Um compromisso com a</span><br>
-					<strong>Criatividade e Inovação</strong>
-				</h2>
-
-				<p>
-					Confira alguns projetos texto texto texto texto texto texto texto texto texto texto
-					texto texto texto texto texto texto texto texto texto texto texto texto texto texto texto texto texto
-				</p>
-			</div>
-
-			<div class="projetos__grid">
-
-				<!-- Projeto 01 -->
-				<a href="https://mooving.com.br/cases/under-division" class="projetos__item">
-					<div class="projetos__imagem">
-						<img src="/assets/images/cases/under-division/banner-under-division-home.jpg" alt="Projeto 01">
-					</div>
-
-					<div class="projetos__info">
-						<span class="projetos__categoria">CATEGORIA / CATEGORIA</span>
-						<h2>Under Division</h2>
-					</div>
-				</a>
-
-				<!-- Projeto 02 -->
-				<a href="https://mooving.com.br/cases/voodoodoll" class="projetos__item">
-					<div class="projetos__imagem">
-						<img src="/assets/images/cases/voodoodoll/banner-voodoodoll-home.jpg" alt="Projeto 01">
-					</div>
-
-					<div class="projetos__info">
-						<span class="projetos__categoria">CATEGORIA / CATEGORIA</span>
-						<h2>Voodoodoll Clothing</h2>
-					</div>
-				</a>
-
-
-				<!-- Projeto 05 -->
-
-				<!-- Projeto 06 -->
-
-			</div>
-
-		</section>
 
 
 
