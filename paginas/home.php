@@ -15,23 +15,23 @@
 		<div class="carrossel-palavras">
 			<div class="conteudo-carrossel">
 
-			<!-- Primeiro grupo -->
-			<h2>Aumente o faturamento da sua empresa <span class="separador">*</span></h2>
-			<h2>Conquiste novos clientes <span class="separador">*</span></h2>
-			<h2>Aumente o faturamento da sua empresa <span class="separador">*</span></h2>
-			<h2>Conquiste novos clientes <span class="separador">*</span></h2>
-			<h2>Aumente o faturamento da sua empresa <span class="separador">*</span></h2>
-			<h2>Conquiste novos clientes <span class="separador">*</span></h2>
-			<h2>Aumente o faturamento da sua empresa <span class="separador">*</span></h2>
+				<!-- Primeiro grupo -->
+				<h2>Aumente o faturamento da sua empresa <span class="separador">*</span></h2>
+				<h2>Conquiste novos clientes <span class="separador">*</span></h2>
+				<h2>Agência de marketing digital em Jundiaí <span class="separador">*</span></h2>
+				<h2>Criação de sites profissionais <span class="separador">*</span></h2>
+				<h2>Branding e identidade visual para empresas <span class="separador">*</span></h2>
+				<h2>Gestão de tráfego pago em Jundiaí <span class="separador">*</span></h2>
+				<h2>Posicione sua marca no mercado <span class="separador">*</span></h2>
 
-			<!-- Segundo grupo (repetido para efeito contínuo) -->
-			<h2>Aumente o faturamento da sua empresa <span class="separador">*</span></h2>
-			<h2>Conquiste novos clientes <span class="separador">*</span></h2>
-			<h2>Aumente o faturamento da sua empresa <span class="separador">*</span></h2>
-			<h2>Conquiste novos clientes <span class="separador">*</span></h2>
-			<h2>Aumente o faturamento da sua empresa <span class="separador">*</span></h2>
-			<h2>Conquiste novos clientes <span class="separador">*</span></h2>
-			<h2>Aumente o faturamento da sua empresa <span class="separador">*</span></h2>
+				<!-- Segundo grupo (repetido para efeito contínuo) -->
+				<h2>Aumente o faturamento da sua empresa <span class="separador">*</span></h2>
+				<h2>Conquiste novos clientes <span class="separador">*</span></h2>
+				<h2>Agência de marketing digital em Jundiaí <span class="separador">*</span></h2>
+				<h2>Criação de sites profissionais <span class="separador">*</span></h2>
+				<h2>Branding e identidade visual para empresas <span class="separador">*</span></h2>
+				<h2>Gestão de tráfego pago em Jundiaí <span class="separador">*</span></h2>
+				<h2>Posicione sua marca no mercado <span class="separador">*</span></h2>
 
 			</div>
 		</div>
@@ -51,7 +51,7 @@
 			</div>
   		<div class="cards">
 			<div class="card">
-				<img src="/assets/images/web-design-criacao-de-sites.webp" width="313" height="313" alt="Imagem 1">
+				<img src="/assets/images/web-design-criacao-de-sites.webp" width="313" height="313" alt="Card Criação de Sites">
 				<h3><span class="light">WEB DESIGN<br></span>CRIAÇÃO DE SITES</h3>
 				<p>
 					Desenvolvemos sites claros, objetivos, modernos, atrativos e funcionais, aumentando a sua presença online.
@@ -65,7 +65,7 @@
 				</nav>
 			</div>
 			<div class="card">
-				<img src="/assets/images/branding-identidade-visual.webp" width="313" height="313" alt="Branding Identidade Visual">
+				<img src="/assets/images/branding-identidade-visual.webp" width="313" height="313" alt="Card Branding Identidade Visual">
 				<h3><span class="light">BRANDING<br></span>IDENTIDADE VISUAL</h3>
 				<p>
 					Uma marca bem construída não apenas atrai, mas também fideliza, tornando-se reconhecida e desejada.
@@ -79,7 +79,7 @@
 				</nav>
 			</div>
 			<div class="card">
-				<img src="/assets/images/gestao-midias-sociais.webp" width="313" height="313" alt="Gestao Midias Sociais">
+				<img src="/assets/images/gestao-midias-sociais.webp" width="313" height="313" alt="Card Gestão de Mídias Sociais">
 				<h3><span class="light">GESTÃO<br></span>MÍDIAS SOCIAIS</h3>
 				<p>
 					Cuidamos das suas redes sociais, aumentando seu engajamento, aproximando e fidelizando clientes.
@@ -93,7 +93,7 @@
 				</nav>
 			</div>
 			<div class="card">
-				<img src="/assets/images/anuncios-trafego-pago.webp" width="313" height="313" alt="Anuncios Trafego Pago">
+				<img src="/assets/images/anuncios-trafego-pago.webp" width="313" height="313" alt="Card Anúncios Trafego Pago">
 				<h3><span class="light">ANÚNCIOS<br></span>TRÁFEGO PAGO</h3>
 				<p>
 					Aumentamos vendas e geramos leads, garantindo que seus conteúdos se conectem com seu público.
@@ -107,7 +107,7 @@
 				</nav>
 			</div>
 			<div class="card">
-				<img src="/assets/images/seo-otimizacao-de-sites.webp" width="313" height="313" alt="SEO Otimização de Sites">
+				<img src="/assets/images/seo-otimizacao-de-sites.webp" width="313" height="313" alt="Card SEO Otimização de Sites">
 				<h3><span class="light">SEO<br></span>OTIMIZAÇÃO DE SITES</h3>
 				<p>
 					Seu site nas primeiras páginas do Google de forma orgânica, sem precisar pagar por clique.
@@ -121,7 +121,7 @@
 				</nav>
 			</div>
 			<div class="card">
-				<img src="/assets/images/video-audiovisual.webp" width="313" height="313" alt="Vídeos Audiovisual">
+				<img src="/assets/images/video-audiovisual.webp" width="313" height="313" alt="Card Vídeos Audiovisual">
 				<h3><span class="light">VÍDEOS<br></span>AUDIOVISUAL</h3>
 				<p>
 					Criamos vídeos profissionais que dão vida à sua comunicação e fortalecem o conceito e imagem da sua marca.
@@ -158,7 +158,110 @@
 		</section>
   		
 		
+		<section class="projetos">
 
+  			<div class="container">
+			<div class="projetos__intro">
+				<h2>
+					<span class="fundoVerde">Um compromisso com</span><br>
+					<strong>Criatividade e Inovação</strong>
+				</h2>
+
+				<p>
+					Confira alguns dos nossos trabalhos e descubra como transformamos ideias em projetos que fortalecem marcas, conectam negócios e criam experiências que fazem a diferença.
+				</p>
+			</div>
+
+			<div class="projetos__grid">
+
+				<!-- Projeto 01 -->
+				<a href="/cases/under-division" class="projetos__item">
+					<div class="projetos__imagem">
+						<img src="/assets/images/cases/under-division/banner-under-division-home.jpg" alt="Banner Under Division">
+					</div>
+
+					<div class="projetos__info">
+						<span class="projetos__categoria">IDENTIDADE VISUAL / MÍDIAS SOCIAIS / VÍDEOS</span>
+						<h2>Under Division</h2>
+					</div>
+				</a>
+
+				<!-- Projeto 02 -->
+				<a href="/cases/voodoodoll" class="projetos__item">
+					<div class="projetos__imagem">
+						<img src="/assets/images/cases/voodoodoll/banner-voodoodoll-home.jpg" alt="Banner Voodoodoll Clothing">
+					</div>
+
+					<div class="projetos__info">
+						<span class="projetos__categoria">LOJA VIRTUAL / LOGOTIPO / IDENTIDADE VISUAL / DESIGN DE MODA</span>
+						<h2>Voodoodoll Clothing</h2>
+					</div>
+				</a>
+
+				<!-- Projeto 03 -->
+				<a href="/cases/bravare" class="projetos__item">
+					<div class="projetos__imagem">
+						<img src="/assets/images/cases/bravare/banner-bravare-home.png" alt="Banner Bravare">
+					</div>
+
+					<div class="projetos__info">
+						<span class="projetos__categoria">LOGOTIPO / IDENTIDADE VISUAL / MANUAL DA MARCA</span>
+						<h2>Bravare</h2>
+					</div>
+				</a>
+				<!-- Projeto 04 -->
+
+				<a href="/cases/luxsign" class="projetos__item">
+					<div class="projetos__imagem">
+						<img src="/assets/images/cases/luxsign/banner-luxsign-home.png" alt="Banner Luxsign">
+					</div>
+
+					<div class="projetos__info">
+						<span class="projetos__categoria">LOGOTIPO / IDENTIDADE VISUAL / MANUAL DA MARCA</span>
+						<h2>Luxsign</h2>
+					</div>
+				</a>
+
+				<!-- Projeto 05 -->
+				<a href="#" class="projetos__item"
+				data-lightbox="/assets/images/cases/icca/site-icca.jpg">
+
+					<div class="projetos__imagem">
+						<img src="/assets/images/cases/icca/icca-banner.jpg" alt="Banner ICCA | Goiânia">
+					</div>
+
+					<div class="projetos__info">
+						<span class="projetos__categoria">SITE INSTITUCIONAL</span>
+						<h2>ICCA | Goiânia</h2>
+					</div>
+				</a>
+
+				<!-- Projeto 06 -->
+				<a href="#" class="projetos__item"
+				data-lightbox="/assets/images/cases/catucaba/catucaba-site.png">
+
+					<div class="projetos__imagem">
+						<img src="/assets/images/cases/catucaba/catucaba-banner.jpg" alt="Banner Residencial Catuçaba">
+					</div>
+
+					<div class="projetos__info">
+						<span class="projetos__categoria">LANDING PAGE</span>
+						<h2>Residencial Catuçaba</h2>
+					</div>
+				</a>
+
+				<!-- Lightbox -->
+				<div class="lightbox" id="lightbox">
+
+					<button class="lightbox__fechar" aria-label="Fechar">&times;</button>
+
+					<div class="lightbox__container">
+						<img src="" alt="" class="lightbox__imagem">
+					</div>
+
+				</div>
+
+		</section>
 
 
 

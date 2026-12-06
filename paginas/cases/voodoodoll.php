@@ -11,7 +11,7 @@
 
 <section class="casePage" style="background-color: #161616;">
     <div class="caseInfo container">
-        <span style="color: #EFEFEF; text-transform: uppercase;" class="categoriasCases">LOJA VIRTUAL / LOGO / BRANDING / DESIGN DE MODA </span>        
+        <span style="color: #EFEFEF; text-transform: uppercase;" class="categoriasCases">LOJA VIRTUAL / LOGOTIPO / IDENTIDADE VISUAL / DESIGN DE MODA </span>        
         <h1 style="color: #EFEFEF;">VOODOODOLL</h1>
         <p style="color: #EFEFEF;">A Mooving foi responsável pelo desenvolvimento da marca Voodoodoll, um projeto que nasceu da conexão entre moda, música e expressão individual. Mais do que criar uma marca de roupas, a proposta foi construir um universo próprio, capaz de traduzir um estilo de vida e conectar pessoas que compartilham da mesma identidade cultural.</p>
 
@@ -76,6 +76,14 @@
     <div class="casePage__grid casePage__grid--one">
         <img src="/assets/images/cases/voodoodoll/banner.jpg" alt="Voodoo Doll">
     </div>
+
+                <!-- Grade com 2 colunas -->
+    <div class="casePage__grid casePage__grid--three">
+        <img src="/assets/images/cases/voodoodoll/chisari-camiseta-voodoodoll-2.jpg" alt="Voodoo Doll">
+        <img src="/assets/images/cases/voodoodoll/chisari-camiseta-voodoodoll-3.jpg" alt="Voodoo Doll">
+        <img src="/assets/images/cases/voodoodoll/chisari-camiseta-voodoodoll-1.jpg" alt="Voodoo Doll">
+    </div>
+
             <!-- Grade com 2 colunas -->
     <div class="casePage__grid casePage__grid--three">
         <img src="/assets/images/cases/voodoodoll/camiseta-oversized-off-white-knight-of-the-moonlight.jpg" alt="Voodoo Doll">
@@ -83,17 +91,19 @@
         <img src="/assets/images/cases/voodoodoll/camiseta-oversized-preta-knight-of-the-moonlight.jpg" alt="Voodoo Doll">
 
     </div>
+
+    
     
       <!-- Grade com 3 colunas -->
     <div class="casePage__grid casePage__grid--one">
-                <img src="/assets/images/cases//voodoodoll/voodoodoll-gif3.gif" alt="Voodoo Doll">
+           <img src="/assets/images/cases//voodoodoll/voodoodoll-gif3.gif" alt="Voodoo Doll">
     </div>
 
       <!-- Grade com 3 colunas -->
     <div class="casePage__grid casePage__grid--three">
-        <img src="/assets/images/cases/voodoodoll/voodoodoll-clothing-segurando-camiseta.png" alt="Voodoo Doll">
-        <img src="/assets/images/cases/voodoodoll/voodoodoll-clothing-segurando-sacola.png" alt="Voodoo Doll">
-        <img src="/assets/images/cases/voodoodoll/voodoodoll-clothing-segurando-camiseta-2.png" alt="Voodoo Doll">
+        <img src="/assets/images/cases/voodoodoll/voodoodoll-clothing-segurando-camiseta.jpg" alt="Voodoo Doll">
+        <img src="/assets/images/cases/voodoodoll/voodoodoll-clothing-segurando-sacola.jpg" alt="Voodoo Doll">
+        <img src="/assets/images/cases/voodoodoll/voodoodoll-clothing-segurando-camiseta-2.jpg" alt="Voodoo Doll">
     </div>
 
 

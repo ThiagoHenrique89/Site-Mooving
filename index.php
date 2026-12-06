@@ -31,12 +31,19 @@ $rotas = [
     ],
     'cases/under-division' => [
         'titulo' => 'Under Division | Mooving',
-        'descricao' => 'Identidade visual para Under Division - São Paulo.'
-    ]
-    ,
+        'descricao' => 'Identidade visual, mídias sociais e vídeos para Under Division'
+    ],
     'cases/voodoodoll' => [
         'titulo' => 'Voodoodoll Clothing | Mooving',
-        'descricao' => 'Branding e Identidade Visual para Voodoodoll Clothing'
+        'descricao' => 'Loja Virtual, logotipo, identidade visual e design de moda para Voodoodoll Clothing'
+    ],
+    'cases/luxsign' => [
+        'titulo' => 'Luxsign | Mooving',
+        'descricao' => 'Logotipo, identidade visual e manual da marca para Luxsign'
+    ],
+    'cases/bravare' => [
+        'titulo' => 'Bravare | Mooving',
+        'descricao' => 'Logotipo, identidade visual e manual da marca para Bravare'
     ]
 ];
 
