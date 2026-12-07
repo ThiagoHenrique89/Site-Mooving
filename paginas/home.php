@@ -44,12 +44,12 @@
         <section class="primeiraSection">
 			<div class="container">
 			<div class="bloco">
-				<div class="coluna esquerda">
+				<div class="coluna esquerda colunaHeader">
 					<span class="subtitulo">COMO PODEMOS AJUDAR?</span>
 					<h2 class="mbz">Soluções estratégicas para impulsionar seu negócio.
 					</h2>
 				</div>
-				<div class="coluna direita">
+				<div class="coluna direita colunaHeader">
 					<p>A Mooving é uma agência full-service que vai além do convencional. Criamos estratégias inovadoras, combinando dados, criatividade e tecnologia para gerar conexões autênticas entre marcas e clientes. Nosso compromisso é entregar soluções que realmente fazem a diferença, fortalecendo negócios e impulsionando resultados que geram crescimento sustentável e relevante no mercado.</p>
 				</div>
 			</div>
