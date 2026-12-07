@@ -537,7 +537,7 @@ footer .container p {
 .conteudo-carrossel {
     display: flex;
     width: max-content;
-    animation: deslizar 50s linear infinite;
+    animation: deslizar 70s linear infinite;
 }
 
 .conteudo-carrossel h2 {
