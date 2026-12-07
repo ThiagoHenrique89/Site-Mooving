@@ -14,24 +14,28 @@
 		<section class="carrosel-section">
 		<div class="carrossel-palavras">
 			<div class="conteudo-carrossel">
+				
+			<h2>Agência de marketing digital em Jundiaí <span class="separador">*</span></h2>
+			<h2>Conquiste novos clientes e aumente suas vendas <span class="separador">*</span></h2>
+			<h2>Criação de sites profissionais e lojas virtuais <span class="separador">*</span></h2>
+			<h2>Branding e identidade visual para empresas <span class="separador">*</span></h2>
+			<h2>Gestão de tráfego pago e anúncios online <span class="separador">*</span></h2>
+			<h2>Apareça no Google com estratégias de SEO <span class="separador">*</span></h2>
+			<h2>Fortaleça sua marca e conquiste o mercado <span class="separador">*</span></h2>
+			<h2>Marketing digital para pequenas e médias empresas <span class="separador">*</span></h2>
+			<h2>Transforme sua presença digital em resultados <span class="separador">*</span></h2>
 
-				<!-- Primeiro grupo -->
-				<h2>Aumente o faturamento da sua empresa <span class="separador">*</span></h2>
-				<h2>Conquiste novos clientes <span class="separador">*</span></h2>
-				<h2>Agência de marketing digital em Jundiaí <span class="separador">*</span></h2>
-				<h2>Criação de sites profissionais <span class="separador">*</span></h2>
-				<h2>Branding e identidade visual para empresas <span class="separador">*</span></h2>
-				<h2>Gestão de tráfego pago em Jundiaí <span class="separador">*</span></h2>
-				<h2>Posicione sua marca no mercado <span class="separador">*</span></h2>
+			<!-- Segundo grupo (repetido para efeito contínuo) -->
 
-				<!-- Segundo grupo (repetido para efeito contínuo) -->
-				<h2>Aumente o faturamento da sua empresa <span class="separador">*</span></h2>
-				<h2>Conquiste novos clientes <span class="separador">*</span></h2>
-				<h2>Agência de marketing digital em Jundiaí <span class="separador">*</span></h2>
-				<h2>Criação de sites profissionais <span class="separador">*</span></h2>
-				<h2>Branding e identidade visual para empresas <span class="separador">*</span></h2>
-				<h2>Gestão de tráfego pago em Jundiaí <span class="separador">*</span></h2>
-				<h2>Posicione sua marca no mercado <span class="separador">*</span></h2>
+			<h2>Agência de marketing digital em Jundiaí <span class="separador">*</span></h2>
+			<h2>Conquiste novos clientes e aumente suas vendas <span class="separador">*</span></h2>
+			<h2>Criação de sites profissionais e lojas virtuais <span class="separador">*</span></h2>
+			<h2>Branding e identidade visual para empresas <span class="separador">*</span></h2>
+			<h2>Gestão de tráfego pago e anúncios online <span class="separador">*</span></h2>
+			<h2>Apareça no Google com estratégias de SEO <span class="separador">*</span></h2>
+			<h2>Fortaleça sua marca e conquiste o mercado <span class="separador">*</span></h2>
+			<h2>Marketing digital para pequenas e médias empresas <span class="separador">*</span></h2>
+			<h2>Transforme sua presença digital em resultados <span class="separador">*</span></h2>
 
 			</div>
 		</div>
@@ -269,7 +273,7 @@
 		<section class="footer-cta">
 			<div class="container">
 				<div class="area-cta">
-					<h2>vamos criar<br> algo incrível</h2>
+					<h2>Aumente o faturamento da sua empresa</h2>
 				</div>
 			</div>
 		</section>

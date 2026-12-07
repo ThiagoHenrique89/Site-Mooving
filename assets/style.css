@@ -475,10 +475,11 @@ footer .container p {
 }
 
 .area-cta h2 {
-    font-size: 8.9em;
+    font-size: 6.9em;
     text-align: center;
     color: #1aff45;
-    line-height: .9;
+    line-height: .78;
+    margin-bottom: 0px;
 }
 
 .area-cta-bloco {
@@ -502,7 +503,7 @@ footer .container p {
 }
 
 .footer-cta {
-    padding: 50px 0 !important;
+    padding: 70px 0 !important;
     background-color: #262626;
 }
 
@@ -755,6 +756,7 @@ box-shadow: 0 4px 8px 0 rgb(0 0 0 / 9%), 0 6px 20px 0 rgb(0 0 0 / 9%);
 span.fundoVerde {
     background-color: #1afe46;
 }
+
 
 /* LIGHTBOX */
 .lightbox {
@@ -1011,7 +1013,8 @@ span.fundoVerde {
     }
 
     .area-cta h2 {
-        font-size: 11vw;
+        font-size: 8.8vw;
+        margin-bottom: 0px;
     }
 
     .coluna-redes {
